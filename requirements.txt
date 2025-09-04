@@ -1,0 +1,14 @@
+# Dependências para todos os scripts de automação
+
+# Organizador de Arquivos
+watchdog>=2.1.9
+
+# Enviador de Relatórios
+pandas>=1.3.5
+matplotlib>=3.5.1
+fpdf>=1.7.2
+
+# Automação Google Sheets
+numpy>=1.21.5
+gspread>=5.1.1
+oauth2client>=4.1.3
